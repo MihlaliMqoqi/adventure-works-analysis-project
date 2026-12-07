@@ -1,0 +1,16 @@
+#Temp files
+*.tmp
+*.temp
+*.log
+
+#Windows temp files
+Thumbs.db
+Desktop.ini
+
+#power BI temp files
+~$*.pbix
+*.bak
+
+#VS code workspace files
+*.code-workspace
+.vscode/
